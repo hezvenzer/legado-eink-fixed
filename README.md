@@ -1,6 +1,6 @@
 # 阅读EINK-fixed
 
-# 最终产物v0.99.7.fixed.v14
+# 最终产物[v0.99.7.fixed.v14](https://github.com/hezvenzer/legado-eink-fixed/releases/download/v0.99.7.fixed.v14/EinkReader_0.99.7_.arm64_v52.apk)
 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=KingNuoNuo&label=views&color=1a1a1a&style=flat-square)
