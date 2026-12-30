@@ -1,5 +1,7 @@
 # 阅读EINK-fixed
 
+# 最终产物v0.99.7.fixed.v14
+
 
 ![Profile Views](https://komarev.com/ghpvc/?username=KingNuoNuo&label=views&color=1a1a1a&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/KingNuoNuo/legado-eink?style=flat-square)
